@@ -1,5 +1,6 @@
 export const BUSINESS_NAME = "Memory Lane Collectibles";
-export const TYPEFORM_ID = "TYPEFORM_ID"; // Replace with your actual Typeform ID
+export const CONTACT_EMAIL = "fitchowen619@gmail.com";
+export const OFFER_HREF = `mailto:${CONTACT_EMAIL}?subject=Collection%20Offer%20Request`;
 
 export const NAV_LINKS = [
   { label: "How It Works", href: "#how-it-works" },
@@ -38,35 +39,41 @@ export const CATEGORIES = [
     description:
       "Baseball, basketball, football, hockey, and soccer cards from vintage to modern.",
     icon: "Trophy" as const,
+    image: "/images/sports_cards_image.png",
   },
   {
     title: "Pokémon Cards",
     description:
       "Graded cards, rare holos, vintage sets, modern chase cards, and full collections.",
     icon: "Sparkles" as const,
+    image: "/images/pokemon_cards_image.png",
   },
   {
     title: "Trading Card Collections",
     description:
       "Large collections, binder collections, sealed boxes, and complete sets.",
     icon: "Library" as const,
+    image: "/images/trading_card_collection_image.png",
   },
   {
     title: "Sports Memorabilia",
     description:
       "Autographed jerseys, signed balls, game used items, and vintage memorabilia.",
     icon: "Award" as const,
+    image: "/images/sports_memorabilia_image.png",
   },
   {
     title: "Vintage Collectibles",
     description: "Old toys, comics, rare collectibles, and specialty items.",
     icon: "Clock" as const,
+    image: "/images/vintage_collectibles.png",
   },
   {
     title: "Sealed Product",
     description:
       "Unopened boxes, booster packs, and factory sealed collectibles.",
     icon: "Package" as const,
+    image: "/images/sealed_product.png",
   },
 ] as const;
 

@@ -1,4 +1,4 @@
-import { BUSINESS_NAME, NAV_LINKS } from "@/lib/constants";
+import { BUSINESS_NAME, NAV_LINKS, OFFER_HREF } from "@/lib/constants";
 
 export function Footer() {
   return (
@@ -30,7 +30,7 @@ export function Footer() {
                 </a>
               ))}
               <a
-                href="#contact"
+                href={OFFER_HREF}
                 className="text-sm transition-colors hover:text-white"
               >
                 Get Your Offer

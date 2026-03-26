@@ -2,6 +2,7 @@
 
 import { ArrowRight } from "lucide-react";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
+import { OFFER_HREF } from "@/lib/constants";
 
 export function FinalCTA() {
   return (
@@ -19,7 +20,7 @@ export function FinalCTA() {
             collectibles into cash.
           </p>
           <a
-            href="#contact"
+            href={OFFER_HREF}
             className="group mt-8 inline-flex items-center gap-2 rounded-md bg-accent px-10 py-4 text-lg font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-xl"
           >
             Get My Offer

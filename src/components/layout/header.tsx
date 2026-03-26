@@ -1,8 +1,9 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
-import { BUSINESS_NAME, NAV_LINKS } from "@/lib/constants";
+import { NAV_LINKS, OFFER_HREF } from "@/lib/constants";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -22,14 +23,18 @@ export function Header() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <a
-          href="#"
-          className={`font-display text-xl font-bold tracking-tight transition-colors ${
-            scrolled ? "text-primary" : "text-white"
-          }`}
-        >
-          {BUSINESS_NAME}
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+        <a href="#" className="shrink-0">
+          <Image
+            src="/images/LOGO.jpg"
+            alt="Memory Lane Collectibles"
+            width={160}
+            height={60}
+            className={`h-12 w-auto rounded transition-all ${
+              scrolled ? "" : "brightness-0 invert"
+            }`}
+            priority
+          />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -45,7 +50,7 @@ export function Header() {
             </a>
           ))}
           <a
-            href="#contact"
+            href={OFFER_HREF}
             className="rounded-md bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-accent-hover hover:shadow-lg"
           >
             Get Your Offer
@@ -75,7 +80,7 @@ export function Header() {
               </a>
             ))}
             <a
-              href="#contact"
+              href={OFFER_HREF}
               onClick={() => setMobileOpen(false)}
               className="mt-2 rounded-md bg-accent px-5 py-3 text-center text-base font-semibold text-white shadow-md transition-colors hover:bg-accent-hover"
             >
