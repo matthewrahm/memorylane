@@ -30,9 +30,7 @@ export function Header() {
             alt="Memory Lane Collectibles"
             width={160}
             height={60}
-            className={`h-12 w-auto rounded transition-all ${
-              scrolled ? "" : "brightness-0 invert"
-            }`}
+            className="h-12 w-auto rounded"
             priority
           />
         </a>
