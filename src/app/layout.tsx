@@ -46,6 +46,10 @@ export const metadata: Metadata = {
     description:
       "We buy card collections of all sizes. Fast cash offers with no fees.",
   },
+  icons: {
+    icon: "/images/LOGO.jpg",
+    apple: "/images/LOGO.jpg",
+  },
   robots: { index: true, follow: true },
 };
 
